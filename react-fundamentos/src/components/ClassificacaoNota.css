@@ -1,0 +1,45 @@
+.classificacao-nota {
+  padding: 16px 24px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.classificacao-nota .nota {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.classificacao-nota .rotulo {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.classificacao-nota.excelente {
+  background: #d4edda;
+  color: #155724;
+  border: 2px solid #28a745;
+}
+
+.classificacao-nota.bom {
+  background: #cce5ff;
+  color: #004085;
+  border: 2px solid #007bff;
+}
+
+.classificacao-nota.regular {
+  background: #fff3cd;
+  color: #856404;
+  border: 2px solid #ffc107;
+}
+
+.classificacao-nota.insuficiente {
+  background: #f8d7da;
+  color: #721c24;
+  border: 2px solid #dc3545;
+}

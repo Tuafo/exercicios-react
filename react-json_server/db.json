@@ -1,0 +1,28 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Teclado Mecânico",
+      "preco": 199.9,
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 2,
+      "nome": "Mouse Gamer",
+      "preco": 149.9,
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 3,
+      "nome": "Monitor 27\"",
+      "preco": 1299,
+      "categoria": "Monitores"
+    },
+    {
+      "nome": "arroz",
+      "preco": 15.79,
+      "categoria": "Alimento",
+      "id": 4
+    }
+  ]
+}
